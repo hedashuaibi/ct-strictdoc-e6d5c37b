@@ -1,0 +1,10 @@
+[project]
+
+features = [
+  "REQUIREMENT_TO_SOURCE_TRACEABILITY",
+  "PROJECT_STATISTICS_SCREEN"
+]
+
+exclude_source_paths = [
+  "test.itest",
+]

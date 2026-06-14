@@ -1,0 +1,8 @@
+[DOCUMENT]
+TITLE: Document with UID
+UID: ABC-123
+
+[TEXT]
+STATEMENT: >>>
+Hello world! 😊😊😊
+<<<

@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Document 2
+
+[REQUIREMENT]
+UID: REQ-002
+TITLE: Requirement title #2
+STATEMENT: >>>
+Requirement statement #2.
+<<<
+RELATIONS:
+- TYPE: Parent
+  VALUE: REQ-001

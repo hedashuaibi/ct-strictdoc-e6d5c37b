@@ -1,0 +1,18 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[[SECTION]]
+UID: AD1
+TITLE: First section
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Second section
+
+[REQUIREMENT]
+STATEMENT: >>>
+Original statement.
+<<<
+
+[[/SECTION]]

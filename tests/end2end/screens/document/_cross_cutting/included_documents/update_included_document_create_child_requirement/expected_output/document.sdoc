@@ -1,0 +1,5 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[DOCUMENT_FROM_FILE]
+FILE: fragment.sdoc

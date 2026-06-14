@@ -1,0 +1,14 @@
+[DOCUMENT]
+TITLE: Document 1
+OPTIONS:
+  VIEW_STYLE: Table
+
+[REQUIREMENT]
+UID: Modified UID
+TITLE: Modified title
+STATEMENT: >>>
+Modified statement.
+<<<
+RATIONALE: >>>
+Modified rationale.
+<<<

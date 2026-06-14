@@ -1,0 +1,6 @@
+[project]
+
+features = [
+  "PROJECT_STATISTICS_SCREEN",
+  "SEARCH"
+]

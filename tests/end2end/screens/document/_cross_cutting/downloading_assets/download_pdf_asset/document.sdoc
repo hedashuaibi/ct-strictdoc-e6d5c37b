@@ -1,0 +1,7 @@
+[DOCUMENT]
+TITLE: Document with a link to CSV
+
+[TEXT]
+STATEMENT: >>>
+`Test link <_assets/foo.csv>`_
+<<<

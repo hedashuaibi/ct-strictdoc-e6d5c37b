@@ -1,0 +1,7 @@
+[DOCUMENT]
+TITLE: Document with Unicode 😊
+
+[TEXT]
+STATEMENT: >>>
+Hello world! 😊😊😊
+<<<

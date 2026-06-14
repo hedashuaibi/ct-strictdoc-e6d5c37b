@@ -1,0 +1,15 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[TEXT]
+STATEMENT: >>>
+Hello world!
+<<<
+
+[DOCUMENT_FROM_FILE]
+FILE: fragment.sdoc
+
+[[SECTION]]
+TITLE: First section
+
+[[/SECTION]]

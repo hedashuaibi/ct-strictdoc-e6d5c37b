@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[[SECTION]]
+TITLE: First section
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Second section
+
+[[/SECTION]]

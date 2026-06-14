@@ -1,0 +1,10 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[[SECTION]]
+TITLE: Section Foobar
+
+[[/SECTION]]
+
+[DOCUMENT_FROM_FILE]
+FILE: fragment.sdoc

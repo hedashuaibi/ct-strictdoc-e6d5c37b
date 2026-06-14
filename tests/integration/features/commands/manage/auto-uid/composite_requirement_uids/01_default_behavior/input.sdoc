@@ -1,0 +1,61 @@
+[DOCUMENT]
+TITLE: Hello world doc
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: TEXT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: False
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+- TAG: COMPOSITE_REQUIREMENT
+  PROPERTIES:
+    IS_COMPOSITE: True
+  FIELDS:
+  - TITLE: MID
+    TYPE: String
+    REQUIRED: False
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: False
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: False
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: MID
+    TYPE: String
+    REQUIRED: False
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: False
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: False
+
+[[COMPOSITE_REQUIREMENT]]
+STATEMENT: System shall do 1.
+
+[REQUIREMENT]
+STATEMENT: System shall do 1.
+
+[[/COMPOSITE_REQUIREMENT]]
+
+[[COMPOSITE_REQUIREMENT]]
+STATEMENT: System shall do 2.
+
+[REQUIREMENT]
+STATEMENT: System shall do 2.
+
+[[/COMPOSITE_REQUIREMENT]]
+
+[[COMPOSITE_REQUIREMENT]]
+STATEMENT: System shall do 3.
+
+[REQUIREMENT]
+STATEMENT: System shall do 3.
+
+[[/COMPOSITE_REQUIREMENT]]

@@ -1,0 +1,9 @@
+[DOCUMENT]
+TITLE: Hello world doc
+OPTIONS:
+  MARKUP: HTML
+
+[TEXT]
+STATEMENT: >>>
+<b>This <a href="#">text</a> will be rendered directly as HTML!</b>
+<<<

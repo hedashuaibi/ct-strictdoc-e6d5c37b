@@ -1,0 +1,7 @@
+[DOCUMENT]
+TITLE: Renamed hello world doc
+
+[TEXT]
+STATEMENT: >>>
+This is a MODIFIED free text.
+<<<

@@ -1,0 +1,18 @@
+[DOCUMENT]
+TITLE: sample
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: TEXT
+  FIELDS:
+  - TITLE: UID
+    TYPE: String
+    REQUIRED: False
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: False
+
+[TEXT]
+STATEMENT: >>>
+Hello world!
+<<<

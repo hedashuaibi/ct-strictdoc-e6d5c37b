@@ -1,0 +1,23 @@
+#
+# This test verifies the following functionality:
+# The default project statistics include metrics summarizing the breakdown of requirement statuses:
+# for each status, there is a metric showing how many requirements have that status.
+#
+# @relation(SDOC-SRS-97, scope=file)
+#
+
+RUN: %strictdoc export %S --output-dir %T | filecheck %s --dump-input=fail
+CHECK: Published: Hello world doc
+
+RUN: %check_exists --file "%T/html/project_statistics.html"
+
+RUN: %cat "%T/html/project_statistics.html" | filecheck %s --dump-input=fail --check-prefix CHECK-HTML
+CHECK-HTML: Test project
+CHECK-HTML: Total documents
+CHECK-HTML: Total requirements
+CHECK-HTML: Requirements status breakdown
+CHECK-HTML: Requirements with status STATUS4
+CHECK-HTML: Requirements with status STATUS3
+CHECK-HTML: Requirements with status STATUS2
+CHECK-HTML: Requirements with status STATUS1
+CHECK-HTML: Requirements with status None

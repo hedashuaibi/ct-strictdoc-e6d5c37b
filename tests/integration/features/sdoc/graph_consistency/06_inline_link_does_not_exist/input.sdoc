@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Doc 1
+
+[[SECTION]]
+TITLE: Hello world
+
+[TEXT]
+STATEMENT: >>>
+[LINK: THIS-DOES-NOT-EXIST]
+<<<
+
+[[/SECTION]]

@@ -1,0 +1,11 @@
+#
+# @relation(SDOC-SRS-72, scope=file)
+#
+
+RUN: %strictdoc export --formats=reqif-sdoc %S/sample.sdoc --output-dir %T
+RUN: reqif validate --use-reqif-schema %T/reqif/output.reqif
+RUN: %strictdoc import reqif sdoc %T/reqif/output.reqif %T/
+RUN: %diff %S/sample.sdoc %T/sample.sdoc
+
+RUN: %cat %T/reqif/output.reqif | filecheck %s
+CHECK: <REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml">

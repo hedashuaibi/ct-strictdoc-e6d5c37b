@@ -1,0 +1,15 @@
+[DOCUMENT]
+TITLE: Hello world doc
+
+[[SECTION]]
+UID: CHAPTER_1
+TITLE: Chapter 1
+
+[TEXT]
+STATEMENT: >>>
+[LINK: CUSTOM-1]
+
+[LINK: CUSTOM-2]
+<<<
+
+[[/SECTION]]

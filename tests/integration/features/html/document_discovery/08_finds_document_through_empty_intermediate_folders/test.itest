@@ -1,0 +1,13 @@
+#
+# @relation(SDOC-SRS-115, scope=file)
+#
+
+RUN: %strictdoc export %S/input --output-dir %T | filecheck %s --dump-input=fail
+CHECK: Published: Hello world doc
+
+RUN: %check_exists --file "%T/html/index.html"
+RUN: %check_exists --file "%T/html/input/intermediate/requirements/input.html"
+
+RUN: %cat %T/html/index.html | filecheck %s --dump-input=fail --check-prefix CHECK-HTML
+CHECK-HTML: Hello world doc
+CHECK-HTML: input.sdoc

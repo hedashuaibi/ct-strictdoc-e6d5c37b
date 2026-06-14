@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[REQUIREMENT]
+UID: Requirement UID
+TITLE: Requirement title
+STATEMENT: >>>
+Requirement statement.
+<<<
+RATIONALE: >>>
+Requirement rationale.
+<<<

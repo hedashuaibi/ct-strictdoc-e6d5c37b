@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Document 1
+OPTIONS:
+  VIEW_STYLE: Table
+
+[REQUIREMENT]
+TITLE: Requirement title
+STATEMENT: >>>
+Requirement statement.
+<<<
+RATIONALE: >>>
+Requirement rationale.
+<<<

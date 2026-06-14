@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[REQUIREMENT]
+UID: REQ-1
+TITLE: Requirement title #1
+STATEMENT: >>>
+Hello world!
+
+Hello world!
+
+Hello world!
+<<<

@@ -1,0 +1,8 @@
+[DOCUMENT]
+MID: ABCD0123
+TITLE: Hello world doc
+
+[TEXT]
+STATEMENT: >>>
+Modified text.
+<<<

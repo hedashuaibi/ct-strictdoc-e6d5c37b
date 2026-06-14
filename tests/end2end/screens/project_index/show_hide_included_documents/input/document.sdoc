@@ -1,0 +1,10 @@
+[DOCUMENT]
+TITLE: Including document
+
+[TEXT]
+STATEMENT: >>>
+Hello world!
+<<<
+
+[DOCUMENT_FROM_FILE]
+FILE: fragment.sdoc

@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[[SECTION]]
+UID: SAME-UID
+TITLE: Section 1
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Section 2
+
+[[/SECTION]]

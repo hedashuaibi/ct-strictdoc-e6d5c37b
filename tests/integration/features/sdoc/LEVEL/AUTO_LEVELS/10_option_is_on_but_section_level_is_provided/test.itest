@@ -1,0 +1,1 @@
+RUN: %expect_exit 0 %strictdoc export %S --output-dir %T

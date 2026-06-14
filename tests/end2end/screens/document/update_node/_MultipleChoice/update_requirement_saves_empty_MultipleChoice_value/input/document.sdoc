@@ -1,0 +1,23 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[GRAMMAR]
+ELEMENTS:
+- TAG: REQUIREMENT
+  FIELDS:
+  - TITLE: CUSTOM_FIELD
+    TYPE: MultipleChoice(A, B, C)
+    REQUIRED: False
+  - TITLE: TITLE
+    TYPE: String
+    REQUIRED: False
+  - TITLE: STATEMENT
+    TYPE: String
+    REQUIRED: True
+
+[REQUIREMENT]
+CUSTOM_FIELD: A
+TITLE: Requirement title
+STATEMENT: >>>
+Requirement statement.
+<<<

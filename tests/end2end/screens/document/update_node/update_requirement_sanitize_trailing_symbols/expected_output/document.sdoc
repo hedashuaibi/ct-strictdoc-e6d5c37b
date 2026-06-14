@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[REQUIREMENT]
+TITLE: Modified title
+STATEMENT: >>>
+Hello world!
+
+Hello world!
+
+Hello world!
+<<<

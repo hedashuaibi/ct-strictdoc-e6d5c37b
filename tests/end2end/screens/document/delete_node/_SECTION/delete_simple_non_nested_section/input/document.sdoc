@@ -1,0 +1,17 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[TEXT]
+STATEMENT: >>>
+Hello world!
+<<<
+
+[[SECTION]]
+TITLE: First section
+
+[TEXT]
+STATEMENT: >>>
+This is a free text of this section.
+<<<
+
+[[/SECTION]]

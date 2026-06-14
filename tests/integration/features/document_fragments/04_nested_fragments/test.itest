@@ -1,0 +1,14 @@
+#
+# @relation(SDOC-SRS-109, scope=file)
+#
+
+RUN: %strictdoc export %S --output-dir %T | filecheck %s --dump-input=fail
+CHECK: Published: Hello world doc
+
+RUN: %cat %T/html/04_nested_fragments/input.html | filecheck %s --dump-input=fail --check-prefix CHECK-HTML
+
+CHECK-HTML:data-level="1"
+CHECK-HTML:data-level="1.1"
+CHECK-HTML:data-level="1.1.1"
+CHECK-HTML:data-level="1.1.1.1"
+CHECK-HTML:data-level="1.1.1.1.1"

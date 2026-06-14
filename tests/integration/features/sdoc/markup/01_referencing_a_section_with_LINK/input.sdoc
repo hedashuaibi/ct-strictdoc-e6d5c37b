@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Hello world doc
+
+[[SECTION]]
+TITLE: Referencing section
+
+[TEXT]
+STATEMENT: >>>
+[LINK: SECTION]
+<<<
+
+[[/SECTION]]

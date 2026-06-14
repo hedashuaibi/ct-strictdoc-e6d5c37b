@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Fragment
+
+[[SECTION]]
+UID: Section-UID-Before
+TITLE: First section
+
+[TEXT]
+STATEMENT: >>>
+This is a free text of this section.
+<<<
+
+[[/SECTION]]

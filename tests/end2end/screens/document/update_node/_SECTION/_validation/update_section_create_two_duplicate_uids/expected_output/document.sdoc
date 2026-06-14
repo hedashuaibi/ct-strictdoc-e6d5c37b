@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[[SECTION]]
+UID: DUPLICATE_UID
+TITLE: First section
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Second section
+
+[[/SECTION]]

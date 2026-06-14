@@ -1,0 +1,12 @@
+[DOCUMENT]
+TITLE: Document title
+
+[TEXT]
+STATEMENT: >>>
+Hello world!
+<<<
+
+[REQUIREMENT]
+STATEMENT: >>>
+Requirement statement.
+<<<

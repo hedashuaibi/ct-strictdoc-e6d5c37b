@@ -1,0 +1,13 @@
+[DOCUMENT]
+TITLE: Document 1
+
+[REQUIREMENT]
+STATEMENT: >>>
+Requirement statement.
+<<<
+COMMENT: >>>
+Comment #1
+<<<
+COMMENT: >>>
+Comment #2
+<<<

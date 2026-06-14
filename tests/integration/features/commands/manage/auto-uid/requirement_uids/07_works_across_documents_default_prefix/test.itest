@@ -1,0 +1,9 @@
+#
+# @relation(SDOC-SRS-85, scope=file)
+#
+
+RUN: cp %S/input1.sdoc %T/
+RUN: cp %S/input2.sdoc %T/
+RUN: %strictdoc manage auto-uid %T/
+RUN: %diff %S/input1.expected.sdoc %T/input1.sdoc
+RUN: %diff %S/input2.expected.sdoc %T/input2.sdoc
